@@ -4,7 +4,11 @@ I am a Member of Technical Staff at DoorDash AI working on (multimodal) post-tra
 ## <i class="fa fa-chevron-right"></i> News
 <table class="table table-hover">
 <tr>
-  <td class='col-md-3'>Sep 2026</td>
+  <td class='col-md-3'>Dec 2026</td>
+  <td>Paper <b>TTE-Flash: Accelerating Reasoning-based Multimodal Representations via Think-Then-Embed Tokens</b> accepted at ICLR 2027. <a href="https://arxiv.org/abs/2605.16638" target="_blank"><button type="button" class="btn btn-primary">pdf</button></a></td>
+</tr>
+<tr>
+  <td class='col-md-3'>July 2026</td>
   <td>Excited to join DoorDash AI as a Member of Technical Staff. <a href="https://x.com/chahuja/status/2095579951588356597" target="_blank"><button type="button" class="btn btn-primary">post</button></a></td>
 </tr>
 <tr>
@@ -19,15 +23,15 @@ I am a Member of Technical Staff at DoorDash AI working on (multimodal) post-tra
   <td class='col-md-3'>Feb 2026</td>
   <td>Preprint <b>Xray-Visual Models: Scaling Vision models on Industry Scale Data</b> now available on arXiv. <a href="https://arxiv.org/abs/2602.16918" target="_blank"><button type="button" class="btn btn-primary">pdf</button></a></td>
 </tr>
-<tr>
-  <td class='col-md-3'>Feb 2026</td>
-  <td>Paper <b>Think Then Embed: Generative Context Improves Multimodal Embedding</b> accepted at ICLR 2026. <a href="https://arxiv.org/abs/2510.05014" target="_blank"><button type="button" class="btn btn-primary">pdf</button></a></td>
-</tr>
 </table>
 
 <button type="button" class="btn btn-info" data-toggle="collapse" data-target="#demo" onclick="change()" id="more">More</button>
 <div id="demo" class="collapse">
 <table class="table table-hover">
+      <tr>
+	    <td class='col-md-3'>Feb 2026</td>
+	    <td>Paper <b>Think Then Embed: Generative Context Improves Multimodal Embedding</b> accepted at ICLR 2026. <a href="https://arxiv.org/abs/2510.05014" target="_blank"><button type="button" class="btn btn-primary">pdf</button></a></td>
+	  </tr>	  
       <tr>
 	    <td class='col-md-3'>February 2025</td>
 	    <td>Paper <b>Multi-Modal Large Language Models as Effective Vision Learners</b> accepted at WACV 2025. <a href="https://openaccess.thecvf.com/content/WACV2025/papers/Sun_Multi-Modal_Large_Language_Models_are_Effective_Vision_Learners_WACV_2025_paper.pdf" target="_blank"><button type="button" class="btn btn-primary">pdf</button></a></td>
@@ -133,25 +137,6 @@ I am a Member of Technical Staff at DoorDash AI working on (multimodal) post-tra
 <table class="table table-hover">
 
 <tr>
-<td class="col-md-3"><a href='https://arxiv.org/abs/2605.16638' target='_blank'><img src="pics/publications/cheng2026.png"/></a> </td>
-<td>
-    <strong>2. TTE-Flash: Accelerating Reasoning-based Multimodal Representations via Think-Then-Embed Tokens</strong><br>
-    J. Cheng, X. Wu, J. Zhang, W. Bao, <strong>C. Ahuja</strong>, S. Mishra, H. Yu, Y. Gao, F. Xia, Q. Guo, and e. al.<br>
-    Preprint 2026<br>
-    
-     
-<a href='javascript: none'
-    onclick='$("#abs_cheng2026").toggle()'><button type='button' class='btn btn-danger'>abs</button></a> <a href='https://arxiv.org/abs/2605.16638' target='_blank'><button type='button' class='btn btn-primary'>pdf</button></a> <br>
-    
-<div id="abs_cheng2026" style="text-align: justify; display: none" markdown="1">
-We propose replacing explicit Chain-of-Thought reasoning with latent think tokens in multimodal embedding systems. These tokens function as latent variables that can generate explicit reasoning traces. The method trains think tokens using generation loss and embedding tokens using contrastive loss, achieving high-performance, reasoning-aware representations at a constant inference cost. Our TTE-Flash-2B model outperforms explicit-CoT alternatives on the MMEB-v2 benchmark while producing interpretable latent think tokens. Testing across 15 video datasets demonstrates scaling improvements and supports adaptive token allocation strategies based on task requirements.
-</div>
-
-</td>
-</tr>
-
-
-<tr>
 <td class="col-md-3"><a href='https://arxiv.org/abs/2602.16918' target='_blank'><img src="pics/publications/mishra2026.png"/></a> </td>
 <td>
     <strong>1. Xray-Visual Models: Scaling Vision models on Industry Scale Data</strong><br>
@@ -180,6 +165,25 @@ We present Xray-Visual, a unified vision model architecture for large-scale imag
 </a>
 
 <table class="table table-hover">
+
+<tr>
+<td class="col-md-3"><a href='https://arxiv.org/abs/2605.16638' target='_blank'><img src="pics/publications/cheng2026.png"/></a> </td>
+<td>
+    <strong>18. TTE-Flash: Accelerating Reasoning-based Multimodal Representations via Think-Then-Embed Tokens</strong><br>
+    J. Cheng, X. Wu, J. Zhang, W. Bao, <strong>C. Ahuja</strong>, S. Mishra, H. Yu, Y. Gao, F. Xia, Q. Guo, and e. al.<br>
+    ICLR 2027<br>
+    
+     
+<a href='javascript: none'
+    onclick='$("#abs_cheng2026").toggle()'><button type='button' class='btn btn-danger'>abs</button></a> <a href='https://arxiv.org/abs/2605.16638' target='_blank'><button type='button' class='btn btn-primary'>pdf</button></a> <br>
+    
+<div id="abs_cheng2026" style="text-align: justify; display: none" markdown="1">
+We propose replacing explicit Chain-of-Thought reasoning with latent think tokens in multimodal embedding systems. These tokens function as latent variables that can generate explicit reasoning traces. The method trains think tokens using generation loss and embedding tokens using contrastive loss, achieving high-performance, reasoning-aware representations at a constant inference cost. Our TTE-Flash-2B model outperforms explicit-CoT alternatives on the MMEB-v2 benchmark while producing interpretable latent think tokens. Testing across 15 video datasets demonstrates scaling improvements and supports adaptive token allocation strategies based on task requirements.
+</div>
+
+</td>
+</tr>
+
 
 <tr>
 <td class="col-md-3"><a href='https://arxiv.org/pdf/2503.00897v1' target='_blank'><img src="pics/publications/gupta2025a.png"/></a> </td>
